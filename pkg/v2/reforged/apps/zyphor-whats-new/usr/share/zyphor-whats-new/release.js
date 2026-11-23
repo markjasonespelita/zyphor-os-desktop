@@ -1,9 +1,42 @@
 const releaseNotes = {
-    distro: "Zyphor OS Ada Lovelace LTS",
-    version: "2.2.1-ada-lovelace-lts-u76",
-    date: "Updated On: November 16, 2026 @ 01:21 PM",
+    distro: "Zyphor OS Ada Lovelace LTS Reforged",
+    version: "2.2.1-ada-lovelace-lts-u79",
+    date: "Updated On: November 23, 2026 @ 08:22 AM",
 
     sections: [
+        {
+            "title": "Clean and Reversible Pentest Setup",
+            "items": [
+                "Done testing? Run `sudo zy setup pentest undo` to remove every pentest tool in one step, no matter which targets you installed (recon, web, wireless, passwords, sniffing, forensics, or exploitation)",
+                "You're shown exactly which packages will be removed and asked to confirm before anything is deleted; add `-y` to skip the prompt",
+                "Unused dependencies are cleaned up afterward, and your user is removed from the `wireshark` group, returning your system to its original state"
+            ]
+        },
+        {
+            "title": "Clean and Reversible Setup",
+            "items": [
+                "Changed your mind? Run `sudo zy setup wine undo` to remove Wine, its related packages, and Zyphor Windows Handler in one step",
+                "Your Windows apps and saves are safe by default; you're asked before `~/.wine` and `~/.local/share/zywin` are deleted, so nothing is removed by accident",
+                "Optionally disable the 32-bit (i386) architecture afterward to return your system to its original state"
+            ]
+        },
+        {
+            "title": "Seamless Windows App Integration",
+            "items": [
+                "No need for terminal setup, complicated Wine configuration, or environment variables; simply double-click a supported file to install or run",
+                "Getting started is as easy as running `sudo zy system upgrade` followed by `sudo zy setup wine` to enable the feature",
+                "Integration includes MIME-type associations, making your Windows apps feel right at home in the desktop environment"
+            ]
+        },
+        {
+            "title": "Cleaner Command Prompt",
+            "items": [
+                "Removed the exit status notification that appeared after a command failed, so your terminal stays clean and uncluttered",
+                "This is part of the default ble.sh configuration included with the Bash setup, so no action is needed on your part",
+                "If you already have your own ~/.blerc file, it overrides the default, so you can copy /etc/zyphor/blerc to your local ~/.blerc to get the update",
+                "If you prefer to see the failure notice again, set bleopt exec_errexit_mark to your preferred mark in your ~/.blerc"
+            ]
+        },
         {
             "title": "Smarter Command History",
             "items": [
